@@ -5,19 +5,38 @@
 <title>קישורים</title>
 <style>
 :root { color-scheme: light dark; }
-body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; }
-main { max-width: 42rem; margin: 0 auto; padding: clamp(2rem, 9vw, 5rem) 1.5rem; }
+body { margin: 0; font: 1rem/1.55 system-ui, sans-serif; color: CanvasText; background: Canvas; }
+main { max-width: 56rem; margin: auto; padding: clamp(2rem, 9vw, 5rem) clamp(1rem, 4vw, 2rem); }
 h1 { font-size: clamp(2.2rem, 6vw, 3rem); line-height: 1.15; margin: 0 0 1rem; }
-p { margin: 0; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: clamp(.875rem, 2.5vw, 1rem); }
+col:first-child { width: 62%; }
+th, td { text-align: start; vertical-align: top; padding: .7rem clamp(.55rem, 2vw, 1rem); border-bottom: 1px solid color-mix(in srgb, CanvasText 25%, Canvas); }
+th { background: color-mix(in srgb, CanvasText 7%, Canvas); }
+p { margin: .35rem 0 0; }
+ul { padding-inline-start: 1rem; margin: 0; }
+li + li { margin-top: .35rem; }
+a { overflow-wrap: anywhere; }
 </style>
 <main>
   <h1>קישורים</h1>
-  <ul>
-    <li><a dir="ltr" style="overflow-wrap:anywhere" href="https://youtubetoguitartabs.com/?song=4fuF9uU26X8">https://youtubetoguitartabs.com/?song=4fuF9uU26X8</a></li>
-    <li><a dir="ltr" style="overflow-wrap:anywhere" href="https://github.com/Robinnnnn/yt-guitar-tabs">https://github.com/Robinnnnn/yt-guitar-tabs</a></li>
-    <li><a dir="ltr" style="overflow-wrap:anywhere" href="https://github.com/Robinnnnn/skills/blob/main/skills/yt-guitar-tabs/SKILL.md">https://github.com/Robinnnnn/skills/blob/main/skills/yt-guitar-tabs/SKILL.md</a></li>
-    <li><a dir="ltr" style="overflow-wrap:anywhere" href="https://x.com/swaglord__420/status/2130761458720141502">https://x.com/swaglord__420/status/2130761458720141502</a></li>
-    <li><a dir="ltr" style="overflow-wrap:anywhere" href="https://github.com/Leonxlnx/cook/blob/main/SKILL.md">https://github.com/Leonxlnx/cook/blob/main/SKILL.md</a></li>
-  </ul>
+  <table lang="en" dir="ltr">
+    <colgroup><col><col></colgroup>
+    <thead><tr><th scope="col">Summary</th><th scope="col">Relevant links</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>YouTube to Guitar Tabs</strong><p>An X post shares a tool that turns solo YouTube guitar performances into synchronized tablature and includes a playable demo, the source code, and a related agent skill.</p></td>
+        <td><ul>
+          <li><a href="https://x.com/swaglord__420/status/2130761458720141502">Original X post</a></li>
+          <li><a href="https://youtubetoguitartabs.com/?song=4fuF9uU26X8">Guitar-tab demo</a></li>
+          <li><a href="https://github.com/Robinnnnn/yt-guitar-tabs">GitHub repository</a></li>
+          <li><a href="https://github.com/Robinnnnn/skills/blob/main/skills/yt-guitar-tabs/SKILL.md">Guitar-tabs skill file</a></li>
+        </ul></td>
+      </tr>
+      <tr>
+        <td><strong>Cook</strong><p>A GitHub skill for AI agents working on visual builds that need to match reference images or videos.</p></td>
+        <td><ul><li><a href="https://github.com/Leonxlnx/cook/blob/main/SKILL.md">Cook skill file</a></li></ul></td>
+      </tr>
+    </tbody>
+  </table>
 </main>
 </html>
